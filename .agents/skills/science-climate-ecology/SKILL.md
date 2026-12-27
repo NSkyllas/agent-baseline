@@ -9,7 +9,7 @@ Page numbers refer to [the maintainer's thesis](https://pure.rug.nl/ws/files/156
 
 The maintainer's earlier results are in `~/GIT/research-knowledge/findings/`, one file per paper or thesis chapter. Check there before stating or reusing any of them; cite the item ID and check the page in the source before it goes into a text. Items marked `draft` are unchecked.
 
-The literature the maintainer collected (about 650 papers, sorted by theme) has a full-text search: `python3 ~/library/tools/search.py '<words>'`, with `--help` for the syntax. Use it to find papers and pages before searching the web or answering from memory, then read the passage in the PDF it names. Page numbers there are PDF pages, not printed ones. The PDFs are copyrighted: quote and cite them, never copy them into a repo.
+The literature the maintainer collected (about 650 papers, sorted by theme) has a full-text search: `python3 ~/library/tools/search.py '<words>'`, with `--help` for the syntax. Use it to find papers and pages before searching the web or answering from memory, then read the passage in the PDF it names. Page numbers there are PDF pages, not printed ones. The maintainer's own papers are marked ★ with their findings file: for those, use the findings items above. The PDFs are copyrighted: quote and cite them, never copy them into a repo.
 
 ## Begin with the organism
 
