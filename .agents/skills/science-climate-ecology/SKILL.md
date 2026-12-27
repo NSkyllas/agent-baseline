@@ -7,6 +7,8 @@ description: Choosing, checking and interpreting climate and weather data for ec
 
 Page numbers refer to [the maintainer's thesis](https://pure.rug.nl/ws/files/1566565137/Complete_thesis.pdf). Rules without a page come from the projects that followed it. General rules on testing are in `science-analysis`, and on files and downloads in `science-data`.
 
+The maintainer's earlier results are in `~/GIT/research-knowledge/findings/`, one file per paper or thesis chapter. Check there before stating or reusing any of them; cite the item ID and check the page in the source before it goes into a text. Items marked `draft` are unchecked.
+
 ## Begin with the organism
 
 - Write one sentence naming the organism or system, the process, where and when it happens, and what it can adjust (pp. 139–141). Without a species or observations, call the work a climate diagnostic.
