@@ -56,6 +56,10 @@ They are two different things, built differently.
 - **A manuscript** comes later and is the final product, for a journal: the article and its supplement, written with `.agents/skills/science-story/references/article-course.md`. It follows the journal's format and author guidelines, usually a .docx for submission, with a PDF of each version for reading. Its figures and tables are numbered and placed as the journal asks, often after the text.
 - Make slides only when the maintainer asks for a presentation.
 
+Writing a report. The maintainer's feedback on reports that concerns how to write them collects here.
+
+- **Explain a measure where it first appears.** Assume a reader with little statistical background. Where a report first uses a statistical measure (an error, a ratio, a correlation, an interval, a test), say in plain words what it measures, give its formula when that helps, and say why it was chosen over the usual alternative. For example: "the mean absolute error, the average of |product − station| over stations, is the error at a typical station; RMSE would let a few stations set the score". Later mentions use the name only.
+
 ## How a document is built
 
 The same in every science repo. The `project` skill names only the paths and the build commands.

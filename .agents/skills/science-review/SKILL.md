@@ -11,10 +11,6 @@ A first reading by the maintainer often finds dense paragraphs, thresholds witho
 
 Every methodological decision a text reports carries its justification where it is reported: the data, regions, period, products, stations, measures, thresholds, tests and exclusions. One sentence or a link to the decision is enough. Give the real reason: a source, our data, a constraint such as access or disk, or a judgement called so. When the reason was never recorded, say that and ask the maintainer rather than inventing one.
 
-## Explain a measure where it first appears
-
-Assume a reader with little statistical background. Where a text first uses a statistical measure (an error, a ratio, a correlation, an interval, a test), say in plain words what it measures, give its formula when that helps, and say why it was chosen over the usual alternative. For example: "the mean absolute error, the average of |product − station| over stations, the error at a typical station; not RMSE, which lets a few stations set the score". Later mentions use the name only.
-
 ## Parameter register
 
 - Every threshold or choice that can change a result has a row in `docs/parameters.md`: name, value, what it does, where it is set in the code, its anchor, the range tested and what changed.
