@@ -52,8 +52,8 @@ The evidence and its certainty stay the same for everyone. Only the order, detai
 
 They are two different things, built differently.
 
-- **A report** is for the maintainer: the results of a session or iteration, for discussion. It is an A4 portrait PDF that reads as a document: flowing text, real tables, captions under figures. It is not a set of slides. A technical guide is built the same way.
-- **A manuscript** is for a journal: the article and its supplement, written with `references/article-course.md`. It follows the journal's format and author guidelines, usually a .docx for submission, with a PDF of each version for reading. Its figures and tables are numbered and placed as the journal asks, often after the text.
+- **A report** is an intermediate product for the maintainer to understand the results of a session or iteration, and to discuss them. It is not a draft of the manuscript. It is an A4 portrait PDF that reads as a document: flowing text, real tables, captions under figures. It is not a set of slides. A technical guide is built the same way.
+- **A manuscript** comes later and is the final product, for a journal: the article and its supplement, written with `.agents/skills/science-story/references/article-course.md`. It follows the journal's format and author guidelines, usually a .docx for submission, with a PDF of each version for reading. Its figures and tables are numbered and placed as the journal asks, often after the text.
 - Make slides only when the maintainer asks for a presentation.
 
 ## How a document is built
