@@ -48,22 +48,33 @@ The evidence and its certainty stay the same for everyone. Only the order, detai
 - Introduce every analysis, test or check in one or two plain sentences, saying what it does and why, before its numbers. Readers do not know in advance what was done.
 - Follow one real example, such as a station or an animal, from data to meaning. Say whether it is typical.
 
-## Page format
+## Reports and manuscripts
 
-- A report is an A4 portrait PDF that reads as a document: flowing text, real tables, captions under figures. It is not a set of slides.
-- A manuscript follows the journal's format, usually a .docx for submission, with a PDF of each version for reading.
-- The technical guide is an A4 PDF too, made from the same source as the online version.
+They are two different things, built differently.
+
+- **A report** is for the maintainer: the results of a session or iteration, for discussion. It is an A4 portrait PDF that reads as a document: flowing text, real tables, captions under figures. It is not a set of slides. A technical guide is built the same way.
+- **A manuscript** is for a journal: the article and its supplement, written with `references/article-course.md`. It follows the journal's format and author guidelines, usually a .docx for submission, with a PDF of each version for reading. Its figures and tables are numbered and placed as the journal asks, often after the text.
 - Make slides only when the maintainer asks for a presentation.
 
 ## How a document is built
 
-The same in every science repo. The `project` skill names only the paths and the build command.
+The same in every science repo. The `project` skill names only the paths and the build commands.
 
-- **One source.** Each report, guide or manuscript is Markdown in the repo. Its PDF, and a manuscript's .docx, are built from it by a script in the repo, never edited by hand. The online text and the PDF therefore show the same pages.
-- **Figures in the text.** Each results section carries its own figure, next to the text it supports, as an image in the Markdown followed by an italic caption paragraph. A document with only tables, or with its figures gathered at the end, is not finished.
-- **Figures from scripts.** A script draws every figure from the result tables, and saves the numbers it plotted beside it as CSV. Change the script, not the picture.
-- **Printing.** A report is printed to A4 by headless Chrome or Chromium from the HTML of its Markdown. A manuscript's .docx is built with a library, so that journal styles and tracked changes stay possible.
-- **Versions.** Every version the maintainer reads is built anew and kept under its own name, with its own file in the feedback log (`science-review`). Built files stay out of Git when they can be rebuilt and are large.
+Both kinds:
+
+- **One source.** The text is Markdown in the repo. A script in the repo builds the output from it; the output is never edited by hand.
+- **Figures from scripts.** A script draws every figure from the result tables and saves the numbers it plotted beside it as CSV. Change the script, not the picture.
+- **Versions.** Every version the maintainer reads is built anew and kept under its own name, with its own file in the feedback log (`science-review`). Built files stay out of Git when they are large and can be rebuilt.
+
+A report:
+
+- **Figures in the text.** Each results section carries its own figure next to the text it supports, as an image in the Markdown followed by an italic caption paragraph. A report with only tables, or with its figures gathered at the end, is not finished.
+- **Printing.** It is printed to A4 by headless Chrome or Chromium from the HTML of its Markdown, so the online text and the PDF show the same pages.
+
+A manuscript:
+
+- **Building.** The .docx is built from the Markdown with a library, so that journal styles, line numbers and tracked changes stay possible. Its PDF is printed from the .docx.
+- **Figures** follow the journal's rules (numbering, place, size, format) and the figure rules below.
 
 ## Figures and maps
 
