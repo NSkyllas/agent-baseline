@@ -51,6 +51,8 @@ The evidence and its certainty stay the same for everyone. Only the order, detai
 ## Page format
 
 - A report is an A4 portrait PDF that reads as a document: flowing text, real tables, captions under figures. It is not a set of slides.
+- Each results section carries its own figure, next to the text it supports. A report with only tables, or with its figures gathered at the end, is not finished.
+- The online text and the PDF come from one source with the same figures, so the two never differ.
 - The technical guide is an A4 PDF too, made from the same source as the online version.
 - Make slides only when the maintainer asks for a presentation.
 
