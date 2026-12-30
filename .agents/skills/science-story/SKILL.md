@@ -51,10 +51,19 @@ The evidence and its certainty stay the same for everyone. Only the order, detai
 ## Page format
 
 - A report is an A4 portrait PDF that reads as a document: flowing text, real tables, captions under figures. It is not a set of slides.
-- Each results section carries its own figure, next to the text it supports. A report with only tables, or with its figures gathered at the end, is not finished.
-- The online text and the PDF come from one source with the same figures, so the two never differ.
+- A manuscript follows the journal's format, usually a .docx for submission, with a PDF of each version for reading.
 - The technical guide is an A4 PDF too, made from the same source as the online version.
 - Make slides only when the maintainer asks for a presentation.
+
+## How a document is built
+
+The same in every science repo. The `project` skill names only the paths and the build command.
+
+- **One source.** Each report, guide or manuscript is Markdown in the repo. Its PDF, and a manuscript's .docx, are built from it by a script in the repo, never edited by hand. The online text and the PDF therefore show the same pages.
+- **Figures in the text.** Each results section carries its own figure, next to the text it supports, as an image in the Markdown followed by an italic caption paragraph. A document with only tables, or with its figures gathered at the end, is not finished.
+- **Figures from scripts.** A script draws every figure from the result tables, and saves the numbers it plotted beside it as CSV. Change the script, not the picture.
+- **Printing.** A report is printed to A4 by headless Chrome or Chromium from the HTML of its Markdown. A manuscript's .docx is built with a library, so that journal styles and tracked changes stay possible.
+- **Versions.** Every version the maintainer reads is built anew and kept under its own name, with its own file in the feedback log (`science-review`). Built files stay out of Git when they can be rebuilt and are large.
 
 ## Figures and maps
 
