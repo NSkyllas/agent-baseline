@@ -82,6 +82,12 @@ Plan several rounds of slow reading and feedback. A text is final only when the 
 
 While the maintainer is reading a version, answer questions and log actions. Do not change that text or its analyses until they say so.
 
+## Weigh every proposal
+
+A proposal is any idea that would change the work: a feedback point, the maintainer's idea in a session, your own plan. Before any work on it, answer three questions: what it costs (length, time, scope, risk), the strongest case against it or where it would mislead, and whether a cheaper or better option exists. Answer with the verdict first, in one of four forms: agree, agree with changes, disagree, unsure. Then the case against. "Nothing serious against" is allowed, as an explicit line; never leave the case against out. A "yes, with caveats" counts as agreement with changes only if the caveats change what is done. Keep it short: an objection invented to fill the section costs the maintainer's time and weakens the real ones. Then follow the maintainer's decision and log it.
+
+**Search to test, not to confirm.** When reading sources about a proposal, look also for what speaks against it: which findings it does not explain, where the method differs, which version it really describes.
+
 ## Feedback round
 
 A report and a manuscript (`science-story`, "Reports and manuscripts") get different rounds. Sort every point by what it is about, not by where it came from: the document sets only the default.
@@ -90,7 +96,7 @@ A report and a manuscript (`science-story`, "Reports and manuscripts") get diffe
 
 **Skill changes wait for the end of the round.** Feedback that changes a skill is collected in `docs/feedback/skill-changes-pending.md` during the round and applied in one shared-skills change after it closes. Feedback on a report changes the report part of the skills; the manuscript part only when the maintainer says so.
 
-**Push back when you honestly disagree.** During a feedback round the maintainer wants an honest opinion, not agreement. When a point or proposal seems wrong, weak or out of scope, say so, with the reason and the evidence, and offer the better option. Then follow the maintainer's decision and log it.
+**Weigh each point** as "Weigh every proposal" says, before agreeing to it.
 
 ### Report round
 
